@@ -260,3 +260,45 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  .desk .staff select{flex:1}
  .desk .staff .row{width:100%}
 }
+/* Storefront footer */
+footer{padding:0;background:#102334;color:#f8fbff}
+.foot{padding:32px 0 22px}
+.foot p{margin:5px 0;color:#b8c9d6;line-height:2;font-size:13px}
+.ftop,.fcall,.fbase,.ftop>div{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.ftop,.fbase{justify-content:space-between}
+.ftop{padding-bottom:22px;border-bottom:1px solid #ffffff24}
+.foot .brand span,.foot .fmap{color:#ff9799}
+.foot .link:hover,.foot .link:focus-visible{color:#fff;background:#ffffff16}
+.foot .fcall a{display:flex;align-items:center;gap:9px;color:white;font-size:19px;font-weight:800;letter-spacing:1px}
+.foot .fcall button{border:1px solid #547182;padding:9px 14px}
+.fgrid{display:grid;grid-template-columns:1.28fr .83fr .75fr 1.18fr;gap:3%;padding:30px 0}
+.foot h3{display:flex;gap:9px;align-items:center;font-size:16px;margin:0 0 14px}
+.foot h3:before{content:"";width:16px;height:3px;border-radius:4px;background:#ed5661}
+.fgrid nav{display:flex;flex-direction:column;align-items:flex-start}
+.fgrid .link,.fbase .link{display:inline-flex;align-items:center;color:#d6e2eb;padding:6px 0;font-size:14px;min-height:36px;font-weight:500;overflow-wrap:anywhere;max-width:100%}
+.fmarks{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.fmarks>div{background:white;border-radius:13px;padding:12px 3px 6px;text-align:center;color:#243f52;font-size:11px;font-weight:700;line-height:1.45}
+.fmarks svg{width:46px;height:46px;display:block;margin:0 auto 8px}
+.foot .fmarks+p{font-size:11px;margin-top:10px}
+.fbase{border-top:1px solid #ffffff24;padding:16px 54px 0 54px}
+.fbase p{margin-left:auto;font-size:12px}
+.fbase .link{font-size:12px}
+@media(max-width:980px){
+ .fgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+ .fgrid section:last-child{grid-row:1;grid-column:2}
+ .ftop>div{gap:10px}
+ .fbase{padding-right:0}
+}
+@media(max-width:640px){
+ .foot{padding:24px 0 80px}
+ .ftop>div{width:100%;justify-content:space-between}
+ .ftop>div:first-child{align-items:flex-start;flex-direction:column;gap:0}
+ .foot .fcall a{font-size:15px;letter-spacing:0;padding:0;gap:4px}
+ .foot .fcall button{font-size:12px;padding:8px 6px}
+ .fgrid{gap:20px 10px;padding:22px 0}
+ .fgrid section,.fgrid section:last-child{grid-column:1/-1;grid-row:auto}
+ .foot h3{font-size:14px;margin-bottom:8px}
+ .fgrid .link{font-size:13px;min-height:40px}
+ .fbase{padding:12px 0;gap:4px}
+ .fbase p{width:100%}
+}
